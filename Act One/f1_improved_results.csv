@@ -1,0 +1,5 @@
+n,m,alpha,chain_mean,chain_max,chain_length,universal_mean,universal_max,universal_chain,linear_mean,linear_max,linear_distance,linear_cluster,robin_mean,robin_max,robin_distance,robin_cluster
+1000,2000,0.5,0.514,3,5,0.461,1,1,2.603,17,12,19,1.77,7,5,19
+10000,20000,0.5,0.4974,5,5,0.206,2,2,2.5859,38,24,37,1.7532,9,7,37
+100000,200000,0.5,0.49832,6,6,0.50448,1,1,2.49119,35,24,34,1.74198,9,8,34
+1000000,2000000,0.5,0.50288,6,7,0.4986,1,1,2.51595,55,42,59,1.75609,11,11,59
