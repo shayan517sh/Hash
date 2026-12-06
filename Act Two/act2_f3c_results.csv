@@ -1,0 +1,16 @@
+alpha,mode,mean_node_probes,maximum_node_probes,mean_bucket_accesses,maximum_chain_length,insertion_bucket_accesses
+0.1,single,0.10006,3,1,4,100000
+0.1,two_random,0.20118,6,2,6,200000
+0.1,two_choice,0.20027,4,2,3,200000
+0.25,single,0.25073,5,1,5,100000
+0.25,two_random,0.49886,7,2,8,200000
+0.25,two_choice,0.50207,4,2,3,200000
+0.5,single,0.50159,6,1,6,100000
+0.5,two_random,1.00214,11,1.99999,9,200000
+0.5,two_choice,1.00408,5,1.99999,4,200000
+1,single,0.9994,8,1,8,100000
+1,two_random,1.99313,13,1.99998,11,200000
+1,two_choice,2.00039,7,1.99998,4,200000
+2,single,2.00133,9,1,9,100000
+2,two_random,3.99138,18,1.99998,12,200000
+2,two_choice,4.00359,9,1.99998,5,200000

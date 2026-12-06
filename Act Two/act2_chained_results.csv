@@ -1,0 +1,5 @@
+mode,n,m,alpha,insertion_bucket_accesses,mean_node_probes,maximum_node_probes,mean_bucket_accesses,maximum_chain_length
+single,100000,100000,1,100000,0.9994,8,1,8
+correlated,100000,100000,1,100000,0.9994,8,1,8
+two_random,100000,100000,1,200000,1.99313,13,1.99998,11
+two_choice,100000,100000,1,200000,2.00039,7,1.99998,4
