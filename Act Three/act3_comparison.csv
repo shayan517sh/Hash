@@ -1,0 +1,3 @@
+method,mean_successful,variance_successful,maximum_successful,mean_unsuccessful,maximum_unsuccessful
+Plain Linear Probing,2.18615,10.1785381775,104,6.18811,114
+Robin Hood Hashing,2.18615,2.3038381775,14,2.52853,15
